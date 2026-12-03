@@ -1,4 +1,4 @@
-# Face Detection using Haar Cascades with OpenCV and Matplotlib
+# Ex12- Face Detection using Haar Cascades with OpenCV and Matplotlib
 ## Name : Piyush Kumar
 ## reg no : 212223220075
 ## Aim
